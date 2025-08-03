@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK-Match: Peta Keahlian untuk Masa Depan Cerahmu</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="logo.png" alt="SMK-Match Logo">
+        </a>
+        <nav class="navbar">
+            <a href="#beranda">Beranda</a>
+            <a href="#jurusan">Jurusan</a>
+            <a href="#zona">Zona</a>
+            <a href="#faq">FAQ</a>
+            <a href="#forum">Forum</a>
+        </nav>
+        <div class="account">
+            <a href="register.html" class="btn">SIGN UP</a>
+            <a href="login.html" class="btn">LOG IN</a>
+        </div>
+    </header>
+
+    <!-- Beranda -->
+    <section id="beranda" class="beranda">
+        <div class="content">
+            <h1>SMK-Match</h1>
+            <p>Peta Keahlian untuk Masa Depan Cerahmu</p>
+            <p>Temukan dan bandingkan jurusan yang sesuai dengan minat dan bakatmu, calon siswa SMK. SMK Bisa! SMK Hebat!</p>
+            <a href="#jurusan" class="btn">Mulai</a>
+        </div>
+        <img src="beranda.png" alt="Ilustrasi Beranda" class="beranda-img">
+    </section>
+
+    <!-- Jurusan -->
+    <section id="jurusan" class="jurusan">
+            <h1>Bidang Keahlian</h1>
+            <div class="grid-container">
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="1 bangunan.png" alt="Bangunan">
+                    <p>1. Teknologi Konstruksi dan Bangunan</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="2 mesin.png" alt="Mesin">
+                    <p>2. Teknologi Manufaktur dan Rekayasa</p>
+                </a>
+                </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="3 tambang.png" alt="Tambang">
+                    <p>3. Energi dan Pertambangan</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="4 ti.png" alt="Teknologi Informasi">
+                    <p>4. Teknologi Informasi</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="5 kesehatan.png" alt="Kesehatan">
+                    <p>5. Kesehatan dan Pekerjaan Sosial</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="6 agri.png" alt="Agrikultur">
+                    <p>6. Agribisnis dan Agriteknologi</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="7 maritim.png" alt="Maritim">
+                    <p>7. Kemaritiman</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="8 bisnis.png" alt="Bisnis">
+                    <p>8. Bisnis dan Manajemen</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="9 pariwisata.png" alt="Pariwisata">
+                    <p>9. Pariwisata</p>
+                </a>
+              </div>
+              <div class="grid-item">
+                <a href="ti.html">
+                    <img src="10 seni.png" alt="Seni">
+                    <p>10. Seni dan Ekonomi Kreatif</p>
+                </a>
+              </div>
+            </div>          
+    </section>
+  
+
+<!-- Zona -->
+<section id="zona" class="zona">
+    <h1>ZONA</h1>
+    <h2>Cari Lokasi</h2><br><br>
+    <div class="filter-container">
+    <div class="dropdown-container">
+        <label for="provinsi">Provinsi</label>
+        <select id="provinsi">
+            <option value="" disabled selected>Pilih Provinsi</option>
+            <option value="Aceh">Aceh</option>
+            <option value="Sumatera Utara">Sumatera Utara</option>
+            <option value="Sumatera Selatan">Sumatera Selatan</option>
+            <option value="Sumatera Barat">Sumatera Barat</option>
+            <option value="Riau">Riau</option>
+            <option value="Kepulauan Riau">Kepulauan Riau</option>
+            <option value="Jambi">Jambi</option>
+            <option value="Bengkulu">Bengkulu</option>
+            <option value="Lampung">Lampung</option>
+            <option value="Bangka Belitung">Bangka Belitung</option>
+            <option value="DKI Jakarta">DKI Jakarta</option>
+            <option value="Jawa Barat">Jawa Barat</option>
+            <option value="Banten">Banten</option>
+            <option value="Jawa Tengah">Jawa Tengah</option>
+            <option value="DI Yogyakarta">DI Yogyakarta</option>
+            <option value="Jawa Timur">Jawa Timur</option>
+            <option value="Bali">Bali</option>
+            <option value="Nusa Tenggara Barat">Nusa Tenggara Barat</option>
+            <option value="Nusa Tenggara Timur">Nusa Tenggara Timur</option>
+            <option value="Kalimantan Barat">Kalimantan Barat</option>
+            <option value="Kalimantan Tengah">Kalimantan Tengah</option>
+            <option value="Kalimantan Selatan">Kalimantan Selatan</option>
+            <option value="Kalimantan Timur">Kalimantan Timur</option>
+            <option value="Kalimantan Utara">Kalimantan Utara</option>
+            <option value="Sulawesi Utara">Sulawesi Utara</option>
+            <option value="Sulawesi Tengah">Sulawesi Tengah</option>
+            <option value="Sulawesi Selatan">Sulawesi Selatan</option>
+            <option value="Sulawesi Tenggara">Sulawesi Tenggara</option>
+            <option value="Gorontalo">Gorontalo</option>
+            <option value="Sulawesi Barat">Sulawesi Barat</option>
+            <option value="Maluku">Maluku</option>
+            <option value="Maluku Utara">Maluku Utara</option>
+            <option value="Papua">Papua</option>
+            <option value="Papua Barat">Papua Barat</option>
+        </select>
+    </div>
+
+    <div class="filter-dropdown">
+        <button id="filter-btn">Filter</button>
+        <div class="filter-content">
+            <label><input type="checkbox" value="Teknologi Konstruksi dan Bangunan"> Teknologi Konstruksi dan Bangunan</label>
+            <label><input type="checkbox" value="Teknologi Manufaktur dan Rekayasa"> Teknologi Manufaktur dan Rekayasa</label>
+            <label><input type="checkbox" value="Energi dan Pertambangan"> Energi dan Pertambangan</label>
+            <label><input type="checkbox" value="Teknologi Informasi"> Teknologi Informasi</label>
+            <label><input type="checkbox" value="Kesehatan dan Pekerjaan Sosial"> Kesehatan dan Pekerjaan Sosial</label>
+            <label><input type="checkbox" value="Agribisnis dan Agriteknologi"> Agribisnis dan Agriteknologi</label>
+            <label><input type="checkbox" value="Kemaritiman"> Kemaritiman</label>
+            <label><input type="checkbox" value="Bisnis dan Manajemen"> Bisnis dan Manajemen</label>
+            <label><input type="checkbox" value="Pariwisata"> Pariwisata</label>
+            <label><input type="checkbox" value="Seni dan Ekonomi Kreatif"> Seni dan Ekonomi Kreatif</label>
+        </div>
+    </div>
+
+</div>
+</section>
+
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+    <h1>FAQ</h1>
+    <h2>Apa yang bisa kami bantu?</h2>
+  
+    <div class="faq-item">
+      <button class="faq-question">Jurusan SMK berdasarkan minat dan bakat saya</button>
+      <div class="faq-answer">
+        <div class="sub-faq">
+        <button class="sub-faq-question">1. Teknologi Konstruksi dan Bangunan</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka menggambar bangunan dan tertarik dengan dunia arsitektur. <br>
+            <em>Program keahlian yang cocok: </em> <b>Desain Pemodelan dan Informasi Bangunan</b> </p><br>
+            <p>2. Saya tertarik dengan pembangunan, konstruksi, dan ingin terlibat dalam proyek fisik. <br>
+            <em>Program keahlian yang cocok: </em> <b>Konstruksi dan Perawatan Bangunan Sipil</b> </p><br>
+            <p>3. Saya ingin bekerja dalam perawatan gedung dan fasilitas bangunan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Perawatan Gedung</b> </p><br>
+            <p>4. Saya suka merancang rumah atau bangunan tempat tinggal.<br>
+            <em>Program keahlian yang cocok: </em>Teknik Konstruksi dan Perumahan</b> </p><br>
+            <p>5. Saya tertarik membuat furnitur dan kerajinan berbahan kayu.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Furnitur</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">2. Teknologi Manufaktur dan Rekayasa</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya senang merakit dan memperbaiki mesin.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Mesin</b> </p><br>
+            <p>2. Saya tertarik dengan kendaraan dan sistem otomotif.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Otomotif</b> </p><br>
+            <p>3. Saya suka mengelas dan bekerja dengan logam.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Pengelasan dan Fabrikasi Logam</b> </p><br>
+            <p>4. Saya tertarik dengan sistem logistik dan manajemen distribusi barang.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Logistik</b> </p><br>
+            <p>5. Saya suka elektronika dan teknologi sensor atau robotik.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Elektronika</b> </p><br>
+            <p>6. Saya ingin belajar tentang teknologi pesawat dan penerbangan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Pesawat Udara</b> </p><br>
+            <p>7. Saya ingin bekerja di industri perkapalan dan konstruksi kapal.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Konstruksi Kapal</b> </p><br>
+            <p>8. Saya suka eksperimen kimia dan bekerja di laboratorium.<br>
+            <em>Program keahlian yang cocok: </em> <b>Kimia Analisis</b> </p><br>
+            <p>9. Saya tertarik dengan proses industri berbasis kimia.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Kimia Industri</b> </p><br>
+            <p>10. Saya ingin memahami proses pembuatan tekstil dan pakaian secara teknis.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Tekstil</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">3. Energi dan Pertambangan</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya tertarik dengan instalasi listrik dan sistem kelistrikan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Ketenagalistrikan</b> </p><br>
+            <p>2. Saya peduli lingkungan dan tertarik pada energi terbarukan seperti tenaga surya atau angin.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Energi Terbarukan</b> </p><br>
+            <p>3. Saya suka peta, pemetaan, dan pengukuran wilayah.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Geospasial</b> </p><br>
+            <p>4. Saya tertarik pada tambang, batuan, dan eksplorasi sumber daya alam.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Geologi Pertambangan</b> </p><br>
+            <p>5. Saya ingin belajar tentang perminyakan dan eksplorasi energi fosil.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Perminyakan</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">4. Teknologi Informasi</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka membuat aplikasi, coding, atau game.<br>
+            <em>Program keahlian yang cocok: </em> <b>Pengembangan Perangkat Lunak dan Gim</b> </p><br>
+            <p>2. Saya tertarik dengan jaringan komputer dan telekomunikasi.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Jaringan Komputer dan Telekomunikasi</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">5. Kesehatan dan Pekerjaan Sosial</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya peduli dengan kesehatan dan ingin membantu merawat orang lain.<br>
+            <em>Program keahlian yang cocok: </em> <b>Layanan Kesehatan</b> </p><br>
+            <p>2. Saya ingin bekerja di laboratorium medis dan menganalisis sampel kesehatan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknik Laboratorium Medik</b> </p><br>
+            <p>3. Saya tertarik dengan obat-obatan dan proses farmasi.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknologi Farmasi</b> </p><br>
+            <p>4. Saya ingin membantu masyarakat secara sosial dan psikologis.<br>
+            <em>Program keahlian yang cocok: </em> <b>Pekerjaan Sosial</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">6. Agribisnis dan Agriteknologi</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka menanam dan merawat tanaman.<br>
+            <em>Program keahlian yang cocok: </em> <b>Agribisnis Tanaman</b> </p><br>
+            <p>2. Saya senang merawat hewan ternak.<br>
+            <em>Program keahlian yang cocok: </em> <b>Agribisnis Ternak</b> </p><br>
+            <p>3. Saya tertarik pada perikanan dan budidaya ikan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Agribisnis Perikanan</b> </p><br>
+            <p>4. Saya ingin belajar cara bertani dengan pendekatan terpadu.<br>
+            <em>Program keahlian yang cocok: </em> <b>Usaha Pertanian Terpadu</b> </p><br>
+            <p>5. Saya tertarik mengolah hasil pertanian menjadi produk siap konsumsi.<br>
+            <em>Program keahlian yang cocok: </em> <b>Agriteknologi Pengolahan Hasil Pertanian</b> </p><br>
+            <p>6. Saya peduli dengan hutan dan lingkungan hidup.<br>
+            <em>Program keahlian yang cocok: </em> <b>Kehutanan</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">7. Kemaritiman</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya ingin mengoperasikan mesin kapal dan bekerja di laut.<br>
+            <em>Program keahlian yang cocok: </em> <b>Teknika Kapal Penangkapan Ikan / Teknika Kapal Niaga</b> </p><br>
+            <p>2. Saya ingin menjadi nahkoda atau pelaut di kapal ikan atau kapal niaga.<br>
+            <em>Program keahlian yang cocok: </em> <b>Nautika Kapal Penangkapan Ikan / Nautika Kapal Niaga</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">8. Bisnis dan Manajemen</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka berdagang dan memasarkan produk.<br>
+            <em>Program keahlian yang cocok: </em> <b>Pemasaran</b> </p><br>
+            <p>2. Saya tertarik dengan administrasi, perkantoran, dan layanan bisnis.<br>
+            <em>Program keahlian yang cocok: </em> <b>Manajemen Perkantoran dan Layanan Bisnis</b> </p><br>
+            <p>3. Saya ingin bekerja di bidang akuntansi atau keuangan.<br>
+            <em>Program keahlian yang cocok: </em> <b>Akuntansi dan Keuangan Lembaga</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">9. Pariwisata</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka jalan-jalan, mengenalkan budaya, dan bekerja di industri pariwisata.<br>
+            <em>Program keahlian yang cocok: </em> <b>Usaha Layanan Pariwisata</b> </p><br>
+            <p>2. Saya tertarik bekerja di hotel dan bidang hospitality.<br>
+            <em>Program keahlian yang cocok: </em> <b>Perhotelan</b> </p><br>
+            <p>3. Saya hobi memasak dan ingin jadi chef.<br>
+            <em>Program keahlian yang cocok: </em> <b>Kuliner / Boga</b> </p><br>
+            <p>4. Saya suka merawat diri dan tertarik di bidang kecantikan atau spa.<br>
+            <em>Program keahlian yang cocok: </em> <b>Kecantikan dan Spa</b> </p><br>
+        </div>
+
+        <button class="sub-faq-question">10. Seni dan Ekonomi Kreatif</button>
+        <div class="sub-faq-answer">
+            <p>1. Saya suka menggambar dan membuat karya seni.<br>
+            <em>Program keahlian yang cocok: </em> <b>Seni Rupa</b> </p><br>
+            <p>2. Saya tertarik pada desain grafis, ilustrasi, dan media visual.<br>
+            <em>Program keahlian yang cocok: </em> <b>Desain Komunikasi Visual</b> </p><br>
+            <p>3. Saya suka membuat produk kerajinan atau kriya.<br>
+            <em>Program keahlian yang cocok: </em> <b>Desain dan Produksi Kriya</b> </p><br>
+            <p>4. Saya hobi bernyanyi, menari, atau tampil di atas panggung.<br>
+            <em>Program keahlian yang cocok: </em> <b>Seni Pertunjukan</b> </p><br>
+            <p>5. Saya suka membuat video, jadi content creator, atau tertarik dengan dunia film.<br>
+            <em>Program keahlian yang cocok: </em> <b>Broadcasting dan Perfilman</b> </p><br>
+            <p>6. Saya ingin membuat animasi 2D/3D dan desain karakter.<br>
+            <em>Program keahlian yang cocok: </em> <b>Animasi</b> </p><br>
+            <p>7. Saya suka desain fashion dan menjahit pakaian.<br>
+            <em>Program keahlian yang cocok: </em> <b>Busana</b> </p><br>
+        </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="faq-item">
+      <button class="faq-question">Profil Lulusan Karir dari setiap jurusan SMK</button>
+      <div class="faq-answer">
+               <div class="sub-faq">
+        <button class="sub-faq-question">1. Teknologi Konstruksi dan Bangunan</button>
+        <div class="sub-faq-answer">
+            <p><b>1.1 Teknik Perawatan Gedung</b><br>
+            <em>Karir: </em>Teknisi pemeliharaan gedung, petugas fasilitas, manajer perawatan properti</p><br>
+            <p><b>1.2 Konstruksi dan Perawatan Bangunan Sipil</b><br>
+            <em>Karir: </em>Drafter sipil, teknisi konstruksi, surveyor lapangan, pengawas proyek</p><br>
+            <p><b>1.3 Teknik Konstruksi dan Perumahan</b><br>
+            <em>Karir: </em>Teknisi perumahan, estimator bangunan, pelaksana proyek pembangunan</p><br>
+            <p><b>1.4 Desain Pemodelan dan Informasi Bangunan</b><br>
+            <em>Karir: </em>Drafter arsitektur, operator CAD, visualisasi arsitektur, BIM modeler</p><br>
+            <p><b>1.5 Teknik Furnitur</b><br>
+            <em>Karir: </em>Pengrajin furnitur, desainer interior, teknisi kayu, produksi mebel</p><br>
+        </div>
+
+        <button class="sub-faq-question">2. Teknologi Manufaktur dan Rekayasa</button>
+        <div class="sub-faq-answer">
+            <p><b>2.1 Teknik Mesin</b><br>
+            <em>Karir: </em>Teknisi mesin industri, mekanik peralatan pabrik, operator mesin CNC</p><br>
+            <p><b>2.2 Teknik Otomotif</b><br>
+            <em>Karir: </em>Mekanik mobil/motor, teknisi bengkel, advisor servis, mekanik kendaraan listrik</p><br>
+            <p><b>2.3 Teknik Pengelasan dan Fabrikasi Logam</b><br>
+            <em>Karir: </em>Welder, teknisi fabrikasi logam, inspektur pengelasan, operator mesin las</p><br>
+            <p><b>2.4 Teknik Logistik</b><br>
+            <em>Karir: </em>Staf gudang, petugas logistik, pengelola distribusi, operator supply chain</p><br>
+            <p><b>2.5 Teknik Elektronika</b><br>
+            <em>Karir: </em>Teknisi elektronik, perakit perangkat elektronik, teknisi service</p><br>
+            <p><b>2.6 Teknik Pesawat Udara</b><br>
+            <em>Karir: </em>Teknisi perawatan pesawat, ground handling, engineer penerbangan</p><br>
+            <p><b>2.7 Teknik Konstruksi Kapal</b><br>
+            <em>Karir: </em>Teknisi bangunan kapal, inspektur galangan, perancang struktur kapal</p><br>
+            <p><b>2.8 Kimia Analisis</b><br>
+            <em>Karir: </em>Analis laboratorium, QC produk industri, teknisi uji bahan kimia</p><br>
+            <p><b>2.9 Teknik Kimia Industri</b><br>
+            <em>Karir: </em>Operator pabrik kimia, teknisi produksi, pengolah limbah industri</p><br>
+            <p><b>2.10 Teknik Tekstil</b><br>
+            <em>Karir: </em>Teknisi produksi tekstil, pengendali mutu kain, operator mesin tekstil</p><br>
+        </div>
+
+        <button class="sub-faq-question">3. Energi dan Pertambangan</button>
+        <div class="sub-faq-answer">
+            <p><b>3.1 Teknik Ketenagalistrikan</b><br>
+            <em>Karir: </em>Teknisi listrik, instalator, petugas distribusi tenaga listrik</p><br>
+            <p><b>3.2 Teknik Energi Terbarukan</b><br>
+            <em>Karir: </em>Teknisi panel surya, teknisi pembangkit energi alternatif, instalator sistem energi bersih</p><br>
+            <p><b>3.3 Teknik Geospasial</b><br>
+            <em>Karir: </em>Surveyor pemetaan, operator GIS, teknisi pemodelan geospasial</p><br>
+            <p><b>3.4 Teknik Geologi Pertambangan</b><br>
+            <em>Karir: </em>Asisten geolog, teknisi tambang, petugas eksplorasi dan pengeboran</p><br>
+            <p><b>3.5 Teknik Perminyakan</b><br>
+            <em>Karir: </em>Teknisi sumur minyak, operator kilang, petugas produksi minyak dan gas</p><br>
+        </div>
+
+        <button class="sub-faq-question">4. Teknologi Informasi</button>
+        <div class="sub-faq-answer">
+            <p><b>4.1 Pengembangan Perangkat Lunak dan Gim</b><br>
+            <em>Karir: </em>Programmer, pengembang aplikasi mobile/web, game developer, QA tester</p><br>
+            <p><b>4.2 Teknik Jaringan Komputer dan Telekomunikasi</b><br>
+            <em>Karir: </em>Teknisi jaringan, administrator sistem, teknisi fiber optik, IT support</p><br>
+        </div>
+
+        <button class="sub-faq-question">5. Kesehatan dan Pekerjaan Sosial</button>
+        <div class="sub-faq-answer">
+            <p><b>5.1 Layanan Kesehatan</b><br>
+            <em>Karir: </em>Asisten perawat, petugas puskesmas, tenaga kesehatan masyarakat</p><br>
+            <p><b>5.2 Teknik Laboratorium Medik</b><br>
+            <em>Karir: </em>Teknisi laboratorium, analis klinis, asisten lab kesehatan</p><br>
+            <p><b>5.3 Teknologi Farmasi</b><br>
+            <em>Karir: </em>Asisten apoteker, teknisi farmasi industri, staf gudang farmasi</p><br>
+            <p><b>5.4 Pekerjaan Sosial</b><br>
+            <em>Karir: </em>Asisten pekerja sosial, petugas layanan masyarakat, pendamping komunitas</p><br>
+        </div>
+
+        <button class="sub-faq-question">6. Agribisnis dan Agriteknologi</button>
+        <div class="sub-faq-answer">
+            <p><b>6.1 Agribisnis Tanaman</b><br>
+            <em>Karir: </em>Petani modern, pengusaha tani, pengelola tanaman hortikultura/perkebunan</p><br>
+            <p><b>6.2 Agribisnis Ternak</b><br>
+            <em>Karir: </em>Peternak, teknisi kandang, penyuluh peternakan</p><br>
+            <p><b>6.3 Agribisnis Perikanan</b><br>
+            <em>Karir: </em>Pembudidaya ikan, teknisi tambak, pengolah hasil perikanan</p><br>
+            <p><b>6.4 Usaha Pertanian Terpadu</b><br>
+            <em>Karir: </em>Wirausaha pertanian, pengelola sistem pertanian kombinasi</p><br>
+            <p><b>6.5 Agriteknologi Pengolahan Hasil Pertanian</b><br>
+            <em>Karir: </em>Teknisi pengolahan makanan, operator produksi, quality control hasil tani</p><br>
+            <p><b>6.6 Kehutanan</b><br>
+            <em>Karir: </em>Pengelola hutan, petugas konservasi, penyuluh kehutanan</p><br>
+        </div>
+
+        <button class="sub-faq-question">7. Kemaritiman</button>
+        <div class="sub-faq-answer">
+            <p><b>7.1 Teknika Kapal Penangkapan Ikan</b><br>
+            <em>Karir: </em>Teknisi mesin kapal, awak kapal tangkap, mekanik perkapalan</p><br>
+            <p><b>7.2 Nautika Kapal Penangkapan Ikan</b><br>
+            <em>Karir: </em>Nahkoda kapal ikan, navigator laut, operator kapal tangkap</p><br>
+            <p><b>7.3 Teknika Kapal Niaga</b><br>
+            <em>Karir: </em>Teknisi mesin kapal niaga, awak mesin, operator kapal dagang</p><br>
+            <p><b>7.4 Nautika Kapal Niaga</b><br>
+            <em>Karir: </em>Perwira navigasi, pelaut niaga, officer kapal kargo</p><br>
+        </div>
+
+        <button class="sub-faq-question">8. Bisnis dan Manajemen</button>
+        <div class="sub-faq-answer">
+            <p><b>8.1 Pemasaran</b><br>
+            <em>Karir: </em>Sales, staf promosi, digital marketer, tenaga penjualan ritel</p><br>
+            <p><b>8.2 Manajemen Perkantoran dan Layanan Bisnis</b><br>
+            <em>Karir: </em>Sekretaris, administrasi kantor, resepsionis, asisten manajer</p><br>
+            <p><b>8.3 Akuntansi dan Keuangan Lembaga</b><br>
+            <em>Karir: </em>Staf akuntansi, kasir, auditor junior, keuangan lembaga</p><br>
+        </div>
+
+        <button class="sub-faq-question">9. Pariwisata</button>
+        <div class="sub-faq-answer">
+            <p><b>9.1 Usaha Layanan Pariwisata</b><br>
+            <em>Karir: </em>Tour guide, staf agen perjalanan, pemandu wisata, travel consultant</p><br>
+            <p><b>9.2 Perhotelan</b><br>
+            <em>Karir: </em>Resepsionis hotel, housekeeper, staf layanan tamu</p><br>
+            <p><b>9.3 Kuliner</b><br>
+            <em>Karir: </em>Koki, asisten dapur, foodpreneur, pengusaha kuliner</p><br>
+            <p><b>9.4 Kecantikan dan Spa</b><br>
+            <em>Karir: </em>Terapis kecantikan, make-up artist, spa therapist, konsultan kecantikan</p><br>
+        </div>
+
+        <button class="sub-faq-question">10. Seni dan Ekonomi Kreatif</button>
+        <div class="sub-faq-answer">
+            <p><b>10.1 Seni Rupa</b><br>
+            <em>Karir: </em>Seniman, ilustrator, pelukis profesional</p><br>
+            <p><b>10.2 Desain Komunikasi Visual</b><br>
+            <em>Karir: </em>Desainer grafis, UI/UX designer, visual content creator</p><br>
+            <p><b>10.3 Desain dan Produksi Kriya</b><br>
+            <em>Karir: </em>Perajin kriya, pengusaha produk handmade, desainer produk</p><br>
+            <p><b>10.4 Seni Pertunjukan</b><br>
+            <em>Karir: </em>Aktor, penyanyi, penari, kru panggung</p><br>
+            <p><b>10.5 Broadcasting dan Perfilman</b><br>
+            <em>Karir: </em>Kameramen, editor video, produser TV, sutradara muda</p><br>
+            <p><b>10.6 Animasi</b><br>
+            <em>Karir: </em>Animator 2D/3D, character designer, storyboard artist</p><br>
+            <p><b>10.7 Busana</b><br>
+            <em>Karir: </em>Desainer busana, penjahit profesional, fashion stylist, wirausaha fesyen</p><br>
+        </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="faq-item">
+      <button class="faq-question">Daftar ekstrakulikuler yang ada di SMK</button>
+      <div class="faq-answer">
+        <b>Pramuka</b> – kegiatan wajib di banyak sekolah untuk melatih kedisiplinan dan jiwa kepemimpinan. <br>
+        <b>Paskibra (Pasukan Pengibar Bendera)</b> – kegiatan untuk siswa yang tertarik pada baris-berbaris dan upacara bendera. <br>
+        <b>PMR (Palang Merah Remaja)</b> – fokus pada pertolongan pertama dan kegiatan sosial kemanusiaan. <br>
+        <b>OSIS (Organisasi Siswa Intra Sekolah)</b> – tempat belajar organisasi, kepemimpinan, dan manajemen acara sekolah. <br>
+        <b>Rohis/Rohkris/Rohbud</b> – kegiatan kerohanian sesuai dengan agama yang dianut siswa. <br>
+        <b>KIR (Kelompok Ilmiah Remaja)</b> – cocok untuk siswa yang suka penelitian dan karya tulis ilmiah. <br>
+        <b>Klub Bahasa (Inggris, Jepang, Korea, dll)</b> – untuk meningkatkan kemampuan berbahasa asing. <br>
+        <b>Ekstrakurikuler Olahraga</b> – seperti futsal, voli, basket, bulu tangkis, pencak silat, dan lainnya. <br>
+        <b>Ekstrakurikuler Seni</b> – meliputi seni musik, tari tradisional, seni rupa, dan teater. <br>
+        <b>Ekstrakurikuler TIK/Programming</b> – untuk siswa jurusan teknologi maupun yang tertarik dunia digital. <br>
+        <b>Jurnalistik</b> – melatih keterampilan menulis berita, membuat buletin, hingga produksi konten media. <br>
+        <b>Broadcasting</b> – mencakup dunia penyiaran, audio visual, dan produksi konten video. <br>
+        <b>Desain Grafis</b> – untuk siswa yang ingin mengembangkan kreativitas visual dan software desain. <br>
+        <b>Paduan Suara/Vokal Grup</b> – untuk yang suka menyanyi dan tampil di acara sekolah. <br>
+        <b>Marching Band/Drumband</b> – kegiatan musik baris yang sering tampil di event sekolah atau kota. <br>
+        <b>Robotik atau Otomasi</b> – ekstrakurikuler yang biasanya tersedia di SMK teknik. <br>
+        <b>Kewirausahaan</b> – cocok untuk siswa yang ingin belajar bisnis sejak sekolah. <br>
+        <b>Pecinta Alam (PA)</b> – kegiatan petualangan alam, hiking, dan konservasi lingkungan. 
+      </div>
+    </div>
+  </section>
+
+<!-- Forum -->
+<section id="forum" class="forum">
+    <h1>Forum</h1>
+    <div class="forum-top">
+        <div class="forum-card">
+            <a href="tel:190301" class="icon-link">
+                <i class="fas fa-phone-alt"></i>
+            </a>
+            <h3>Phone</h3>
+            <p>190301</p>
+        </div>
+        <div class="forum-card">
+            <a href="mailto:hallo@smkmatch" class="icon-link">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <h3>Email</h3>
+            <p>hallo@smkmatch</p>
+        </div>
+        <div class="forum-card">
+            <a href="https://www.instagram.com/alussias" target="_blank" class="icon-link">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <h3>Social Media</h3>
+            <p>@smkmatch.id</p>
+        </div>
+    </div>
+
+    <div class="forum-bottom">
+        <div class="form-container">
+            <h2>Get in Touch</h2>
+            <form action="#">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Message" rows="13" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+        <div class="map-container">
+            <a href="https://www.google.com/maps" target="_blank">
+                <img src="peta.png" alt="Peta">
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>

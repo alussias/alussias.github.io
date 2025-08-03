@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,500;0,600;1,100;1,300&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+
+$red: #eb4d4b;
+$black: #25184f;
+$light-color: #666;
+$light-bg: #f9f9f9;
+$border: .1rem solid rgba(0, 0, 0, .3);
+$box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+
+@mixin grid($value) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax($value, 1fr));
+    gap: 1.5rem;
+}
+
+%text-stroke {
+    color: #fff;
+    cursor: pointer;
+    -webkit-text-stroke: .1rem $black;
+
+    &:hover {
+        -webkit-text-stroke: .1rem $red;
+    }
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 7rem;
+    overflow-x: hidden;
+
+    &::-webkit-scrollbar {
+        width: 1rem;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: #fff;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: $red;
+        border-radius: 5rem;
+    }
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: $box-shadow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 7%;
+    background: #fff;
+
+    .logo {
+        font-size: 2.5rem;
+        color: $black;
+        font-weight: bolder;
+
+        img {
+            max-height: 6rem;
+        }
+
+        i {
+            color: $red;
+        }
+    }
+
+    .navbar {
+        a {
+            font-size: 1.7rem;
+            color: $light-color;
+            margin: 0 2.3rem;
+
+            &:hover {
+                color: $red;
+            }
+
+            &.active {  
+                font-weight: bold; 
+                color: $red;  
+            }
+        }
+    }
+
+    .icons div,
+    .icons a {
+        font-size: 2.5rem;
+        margin-left: 2rem;
+        @extend %text-stroke;
+    }
+
+    .account {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 1rem 3rem;
+        font-size: 1.4rem;
+        color:$light-color;
+        background: transparent;
+        border-radius: 2rem;
+        text-transform: uppercase;
+        text-align: center;
+
+        &:hover {
+            background: $red; 
+            color: #fff;
+            padding: 0.8rem 3rem; 
+        }
+    }
+}
+
+/* Gaya untuk Beranda */
+.beranda {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5rem 9%;
+    background: #eaf4ff;
+    position: relative;
+    min-height: 100vh;
+
+    .content {
+        max-width: 50%;
+        h1 {
+            font-size: 3rem;
+            color: $black;
+        }
+
+        p {
+            font-size: 1.6rem;
+            color: $light-color;
+            margin: 1rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 3rem;
+            font-size: 1.6rem;
+            color: #fff;
+            background: $red;
+            border-radius: 2rem;
+            text-transform: uppercase;
+
+            &:hover {
+                background: darken($red, 10%);
+            }
+        }
+    }
+
+    .content p:nth-child(2) { 
+        font-size: 1.6rem;
+        color: $light-color;
+        margin: 1rem 0;
+        font-weight: bold; 
+        font-style: italic; 
+    }
+    
+    .beranda-img {
+        max-width: 40%; 
+        position: absolute; 
+        bottom: 0; 
+        right: 5rem; 
+        margin: 0; 
+        z-index: 0;
+    }
+}
+
+/* Gaya untuk Jurusan */
+#jurusan {
+    text-align: center;
+    padding: 5rem 9%;
+    background: #eaf4ff;
+
+    h1 {
+        font-size: 3rem;
+        color: $black;
+        margin-bottom: 3rem;
+    }
+
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 20px;
+    padding: 0 20px;
+  }
+  
+  .grid-item {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.01s, box-shadow 0.3s;
+  }
+  
+  .grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .grid-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  
+  .grid-item p {
+    margin-top: 7px;
+    font-size: 1.2rem;
+    color: $red;
+    font-weight: bold;
+    
+  }
+
+/* Gaya untuk FAQ */
+.faq {
+    text-align: center;
+    padding: 5rem 9%;
+    background: #eaf4ff;
+}
+.faq h1 {
+    font-size: 3rem;
+    color: #0d0d0d;
+    margin-bottom: 2rem;
+}
+
+.faq h2 {
+    font-size: large;
+    color: #ff5733;
+    margin-bottom: 1.5rem;
+}
+  
+    .faq-item {
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #ddd;
+  
+      .faq-question {
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: none;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+  
+        &:hover {
+          background: #d5dde8;
+        }
+      }
+  
+      .faq-answer {
+        padding: 0 1rem 1rem;
+        display: none;
+        font-size: 1rem;
+        color: #333;
+        text-align: left;
+      }
+  
+      &.active .faq-answer {
+        display: block;
+      }
+    }
+
+    .sub-faq-answer {
+    display: none;
+    font-size: 1rem;
+    padding: 10px;
+    }
+
+    .sub-faq-question {
+    background-color: #e0e0e0;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    margin-top: 5px;
+    font-weight: bold;
+    }
+  
+
+/* Gaya untuk Zona */
+.zona {
+    text-align: center;
+    padding: 5rem 9%;
+    background: #eaf4ff;
+    width: 100vw;
+    min-height: 85vh;
+
+    h1 {
+        font-size: 3rem;
+        color: $black;
+        margin-bottom: 1.5rem;
+    }
+    
+    h2 {
+        font-size: large;
+        color: $black;
+    }
+
+    /* Container untuk dropdown dan filter */
+    .filter-container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 15px; 
+    }
+
+    /* Dropdown Provinsi */
+    .dropdown-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 50%;
+        max-width: 400px;
+
+        label {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+
+            &:hover {
+                border-color: #ef7f7d;
+            }
+        }
+    }
+
+    /* Filter Dropdown */
+    .filter-dropdown {
+        width: 45%;
+        max-width: 500px;
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        border: 1px solid #ccc;
+        text-align: left;
+
+        button {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            background: $red;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+
+            &:hover {
+                background: #ef7f7d;
+            }
+        }
+
+        .filter-content {
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 12px; 
+            padding: 10px;
+
+            label {
+                display: flex;
+                align-items: center;
+                font-size: 0.9rem;
+                padding: 6px 8px;
+                background: #f8f9fa;
+                border-radius: 5px;
+                transition: background 0.3s ease-in-out;
+                cursor: pointer;
+                white-space: nowrap; 
+
+                &:hover {
+                    background: #e2e6ea;
+                }
+
+                input {
+                    margin-right: 6px;
+                }
+            }
+        }
+    }
+}
+
+
+/* Gaya untuk Forum */
+.forum {
+    text-align: center;
+    padding: 5rem 9%;
+    background: #eaf4ff;
+
+    h1 {
+        font-size: 3rem;
+        color: $black;
+        margin-bottom: 3rem;
+    }
+
+    .forum-top {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+
+        .forum-card {
+            flex: 1;
+            max-width: calc(33.333% - 1rem);
+            background: #fff;
+            padding: 2rem;
+            text-align: center;
+            border-radius: .5rem;
+            box-shadow: $box-shadow;
+            
+            h3 {
+                font-size: 1.6rem;
+                color: $black;
+                margin-bottom: .5rem;
+            }
+
+            p {
+                font-size: 1.4rem;
+                color: $red;
+                font-weight: bold;
+            }
+        }
+
+        .forum-card i {
+            font-size: 3rem; 
+            color: $black;
+            margin-bottom: 1rem; 
+
+            &:hover {
+                color: lighten($red, 20%); 
+                transform: scale(1); 
+            }
+        }
+    }
+
+    .forum-bottom {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+
+        .form-container {
+            flex: 1;
+            max-width: calc(50% - 1rem);
+            text-align: left;
+
+            h2 {
+                font-size: 2rem;
+                color: $black;
+                margin-bottom: 1rem;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+
+                input, textarea {
+                    width: 100%;
+                    padding: 1rem;
+                    font-size: 1.4rem;
+                    border: $border;
+                    border-radius: .5rem;
+                }
+
+                button {
+                    background: $red;
+                    color: #fff;
+                    border: none;
+                    padding: 1rem;
+                    font-size: 1.4rem;
+                    border-radius: .5rem;
+                    cursor: pointer;
+                    transition: background 0.3s;
+                    margin-top: 2rem;
+
+                    &:hover {
+                        background: darken($red, 10%);
+                    }
+                }
+            }
+        }
+
+        .map-container {
+            flex: 1;
+            max-width: calc(50% - 1rem);
+            text-align: right;
+
+            img {
+                width: 100%;
+                border: 2px solid #ccc;
+                border-radius: .5rem;
+                margin-bottom: 1rem;
+            }            
+        }
+    }
+}
